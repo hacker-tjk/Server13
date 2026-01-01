@@ -1,0 +1,6 @@
+aiogram==2.25.1
+g4f==0.5.7.3
+google-generativeai
+curl_cffi
+requests
+yt-dlp
